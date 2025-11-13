@@ -1,0 +1,2299 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="pt-pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="author" content="Nicola D. João" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <meta name="description" content="" />
+    <title>Farmaclinic - Centro Medico</title>
+    <link href="assets/images/logo/logo_Farma.png" rel="icon" />
+    <!--  Fonts ==
+    -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&amp;family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;family=Rubik:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!--  Stylesheets==
+    -->
+    <link href="assets/css/vendor.min.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+      <link href="./assets/css/owl.carousel.css" rel="stylesheet" />
+    	
+  </head>
+  <body>
+    <div class="preloader">
+      <div class="spinner">
+        <div class="dot1"></div>
+        <div class="dot2"></div>
+      </div>
+    </div>
+    <div class="cursor">
+      <div class="cursor__inner cursor__inner--circle"></div>
+      <div class="cursor__inner cursor__inner--dot"></div>
+    </div>
+    <!-- End .cursor-->
+    <!-- Document Wrapper-->
+    <div class="wrapper clearfix" id="wrapperParallax">
+      <!--
+      ============================
+      Module Fullscreen
+      ============================
+      -->
+      <div class="module-content module-fullscreen module-search-box">
+        <div class="pos-vertical-center">
+          <div class="container">
+            <div class="row">
+              <div class="col-sm-12 col-md-12 col-lg-8 offset-lg-2">
+                <form class="form-search">
+                  <input
+                    class="form-control"
+                    type="text"
+                    placeholder="type words then enter"
+                  />
+                  <button></button>
+                </form>
+                <!-- End .form-search -->
+              </div>
+              <!-- End .col-lg-8 -->
+            </div>
+            <!--  End .row-->
+          </div>
+          <!--  End .container-->
+        </div>
+        <a class="module-cancel" href="#"><i class="fas fa-times"></i></a>
+        <!-- End .module-cancel-->
+      </div>
+      <!--End pos-vertical-center-->
+      <!--
+      ============================
+      Header #02
+      ============================
+      -->
+      <header class="header header-light header-topbar" id="navbar-spy">
+        <!-- Start .top-bar-->
+
+        <!-- End .top-bar-->
+        <nav class="navbar navbar-expand-xl navbar-sticky" id="primary-menu">
+          <a class="navbar-brand" href="index.html"
+            ><img
+              class="logo-dark"
+              width="100"
+              src="assets/images/logo/logo_Farma.png"
+              alt="Medisch Logo" /><img
+              class="logo logo-mobile"
+              src="assets/images/logo/logo_Farma.png"
+              alt="Medisch Logo"
+          /></a>
+          <div class="module-holder module-holder-phone">
+            <!--  Start Module Search  -->
+            <div class="module module-search float-left">
+              <div class="module-icon search-icon">
+                <i class="icon-search" data-hover=""></i>
+              </div>
+            </div>
+            <!--  End .module-search-->
+            <!-- Start .module-language-->
+            <div class="module module-language">
+            
+            
+            </div>
+            <button
+              class="navbar-toggler collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarContent"
+              aria-controls="navbarContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+          </div>
+          <div class="collapse navbar-collapse" id="navbarContent">
+            <ul class="navbar-nav">
+              <!-- ===== Substitui apenas este bloco no teu header ===== -->
+              <li class="nav-item has-dropdown position-relative" data-hover="">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="#sDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span>Especialidades</span>
+                </a>
+
+                <ul
+                  class="dropdown-menu two-columns shadow"
+                  aria-labelledby="#sDropdown"
+                >
+                  <li><a class="dropdown-item" href="#">Cardiologia</a></li>
+                  <li><a class="dropdown-item" href="#">Oftalmologia</a></li>
+                  <li><a class="dropdown-item" href="#">Pneumologia</a></li>
+                  <li><a class="dropdown-item" href="#">Pediatria</a></li>
+                  <li><a class="dropdown-item" href="#">Dermatologia</a></li>
+                  <li><a class="dropdown-item" href="#">Ortopedia</a></li>
+                  <li>
+                    <a class="dropdown-item" href="#">Gastroenterologia</a>
+                  </li>
+                  <li><a class="dropdown-item" href="#">Endocrinologia</a></li>
+                  <li><a class="dropdown-item" href="#">Neurologia</a></li>
+                  <li><a class="dropdown-item" href="#">Urologia</a></li>
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      >Ginecologia e Obstetrícia</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Otorrinolaringologia</a>
+                  </li>
+                  <li><a class="dropdown-item" href="#">Psicologia</a></li>
+                  <li>
+                    <a class="dropdown-item" href="#">Medicina Familiar</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Medicina Interna</a>
+                  </li>
+                </ul>
+              </li>
+              <!-- ===== fim do bloco ===== -->
+              <style>
+                /* Força dropdown em 2 colunas, específico para o teu header */
+                #primary-menu .dropdown-menu.two-columns {
+                  display: flex !important;
+                  flex-wrap: wrap !important;
+                  width: 420px !important; /* ajusta conforme necessidade */
+                  padding: 12px 14px !important;
+                  box-sizing: border-box;
+                  max-height: 380px;
+                  overflow-y: auto;
+                  border-radius: 0.35rem;
+                }
+
+                /* Cada item ocupa metade da largura */
+                #primary-menu .dropdown-menu.two-columns > li {
+                  width: 50% !important;
+                  list-style: none;
+                  padding: 4px 0;
+                  box-sizing: border-box;
+                }
+
+                /* Usa classes do Bootstrap para parecer nativo */
+                #primary-menu .dropdown-menu.two-columns .dropdown-item {
+                  display: block;
+                  padding: 6px 10px;
+                  white-space: nowrap;
+                }
+
+                /* Hover/focus */
+                #primary-menu .dropdown-menu.two-columns .dropdown-item:hover {
+                  color: #0d6efd;
+                  background: transparent;
+                }
+
+                /* Torna o parent posicionado para o ::before divisor se quiseres usar */
+                #primary-menu .nav-item.has-dropdown.position-relative {
+                  position: relative;
+                }
+
+                /* Linha divisória opcional (ativa ao trocar display para block) */
+                #primary-menu .dropdown-menu.two-columns::before {
+                  content: "";
+                  position: absolute;
+                  left: 50%;
+                  top: 8px;
+                  height: calc(100% - 16px);
+                  width: 1px;
+                  background: rgba(0, 0, 0, 0.06);
+                  transform: translateX(-0.5px);
+                  pointer-events: none;
+                  display: none; /* trocar para block para mostrar a linha */
+                }
+
+                /* Responsivo: passa para 1 coluna em telas pequenas */
+                @media (max-width: 767.98px) {
+                  #primary-menu .dropdown-menu.two-columns {
+                    width: 100% !important;
+                    display: block !important;
+                  }
+                  #primary-menu .dropdown-menu.two-columns > li {
+                    width: 100% !important;
+                  }
+                  #primary-menu .dropdown-menu.two-columns::before {
+                    display: none;
+                  }
+                }
+              </style>
+
+              <li class="nav-item has-dropdown" data-hover="">
+                <a class="dropdown-toggle" href="#" data-toggle="dropdown"
+                  ><span>Serviços</span></a
+                >
+                <ul class="dropdown-menu">
+                  <li class="nav-item">
+                    <a href="doctors-timetable.html"
+                      ><span>Exames de
+Diagnóstico</span></a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a href="doctors-standard.html"
+                      ><span>Análises Clínicas</span></a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a href="doctors-modern.html"
+                      ><span>Saúde Ocupacional</span></a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a href="doctors-grid.html"><span>Atendimento
+Ambulatorial e
+Medicina Geral</span></a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="doctors-grid.html"><span>Consultas de
+Especialidade</span></a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="doctors-grid.html"><span>Fisioterapia</span></a>
+                  </li>
+                  
+                </ul>
+              </li>
+              <li class="nav-item has-dropdown" data-hover="">
+                <a class="dropdown-toggle" href="#" data-toggle="dropdown"
+                  ><span>Medicina do trabalho</span></a
+                >
+                <ul class="dropdown-menu">
+                  <li class="nav-item">
+                    <a href="page-about.html"><span>serviços #4</span></a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="page-our-services.html"
+                      ><span>serviços #4</span></a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a href="single-service.html"
+                      ><span>serviços #4</span></a
+                    >
+                  </li>
+                
+                  
+                </ul>
+              </li>
+              <li class="nav-item has-dropdown" data-hover="">
+                <a class="dropdown-toggle" href="#" data-toggle="dropdown"
+                  ><span>Sobre Nós</span></a
+                >
+                <ul class="dropdown-menu">
+                  <li class="nav-item">
+                    <a href="page-about.html"><span>Sobre Nós</span></a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="page-our-services.html"
+                      ><span>Nossa Historia</span></a
+                    >
+                  </li>
+                  
+                </ul>
+              </li>
+
+              <li class="nav-item has-dropdown active" id="departments" data-hover="">
+                <a
+                  class="dropdown-toggle"
+                  href="page-departments.html"
+                  data-toggle="dropdown"
+                  ><span>FarmaClinic</span></a
+                >
+                <ul class="dropdown-menu">
+                  <li class="nav-item active">
+                    <a href="neurology-clinic.html"
+                      ><span style="font-weight: 800;">Centro Medico</span></a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a href="neurology-clinic.html"
+                      ><span>Fisioterapia</span></a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a href="pathology-clinic.html"><span>Farmácia</span></a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="laboratory-analysis.html"
+                      ><span>Corporate</span></a
+                    >
+                  </li>
+                  
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item" id="contact" data-hover="">
+                <a href="contact.html"><span>contacto</span></a>
+              </li>
+            </ul>
+            <div class="module-holder">
+              <!--  Start Module Search  -->
+              <div class="module module-search float-left">
+                <div class="module-icon search-icon">
+                  <i class="icon-search" data-hover=""></i>
+                </div>
+              </div>
+              <!--  End .module-search-->
+              <!-- Start .module-contact-->
+              <div class="module-contact">
+                <a class="btn btn--secondary" href="doctors-timetable.html"
+                  >Horário dos médicos</a
+                ><a
+                  class="btn btn--primary btn-line btn-line-after"
+                  href="page-appointments.html"
+                >
+                  <span>marcar consulta</span
+                  ><span class="line"> <span></span></span
+                ></a>
+              </div>
+            </div>
+            <!--  End .module-holder-->
+          </div>
+          <!--  End .navbar-collapse-->
+        </nav>
+        <!--  End .container-->
+      </header>
+      <!-- 
+      ============================
+      Slider #02 Section
+      ============================
+      -->
+      <section class="slider slider-2" id="slider-2">
+  <div class="container-fluid pr-0 pl-0">
+    <div
+      class="slider-carousel owl-carousel carousel-navs"
+      data-slide="1"
+      data-slide-rs="1"
+      data-autoplay="true"
+      data-nav="true"
+      data-dots="false"
+      data-space="0"
+      data-loop="true"
+      data-speed="800"
+      data-slider-id="#custom-carousel"
+    >
+<!-- Slide 1 (vídeo de fundo) -->
+<div class="slide bg-overlay-dark-slider bg-overlay-video">
+  <!-- Vídeo de fundo -->
+  <video class="video-bg" autoplay muted loop playsinline>
+    <source src="assets/images/video/doct1.mov" type="video/mp4" />
+  </video>
+
+  <!-- Conteúdo -->
+  <div class="container">
+    <div class="slide-content">
+      <div class="row align-items-center">
+        <div class="col-12 col-lg-7">
+          <h1 class="slide-headline">
+            Saúde e bem-estar para toda a família.
+          </h1>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="slide-list">
+            <div class="icon">
+              <i class="flaticon-025-examination"></i>
+              <p>Exame</p>
+            </div>
+            <div class="icon">
+              <i class="flaticon-019-prescription"></i>
+              <p>Prescrição</p>
+            </div>
+            <div class="icon">
+              <i class="flaticon-043-cardiogram"></i>
+              <p>Cardiograma</p>
+            </div>
+            <div class="icon">
+              <i class="flaticon-046-blood-pressure"></i>
+              <p>Pressão</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      <!-- Slide 2
+      <div class="slide bg-overlay bg-overlay-dark-slider">
+        <div class="bg-section">
+         <video autoplay muted loop playsinline preload="auto" class="bg-video">
+      <source src="assets/images/video/doct.mp4" type="video/mp4" />
+      O seu navegador não suporta vídeos HTML5.
+    </video>
+        </div>
+        <div class="container">
+          <div class="slide-content">
+            <div class="row align-items-center">
+              <div class="col-12 col-lg-7">
+                <h1 class="slide-headline">
+                  Cuidados de Saúde Verdadeiros para a Sua Família
+                </h1>
+              </div>
+              <div class="col-12 col-lg-6">
+                <div class="slide-list">
+                  <div class="icon">
+                    <i class="flaticon-025-examination"></i>
+                    <p>Exame</p>
+                  </div>
+                  <div class="icon">
+                    <i class="flaticon-019-prescription"></i>
+                    <p>Prescrição</p>
+                  </div>
+                  <div class="icon">
+                    <i class="flaticon-043-cardiogram"></i>
+                    <p>Cardiograma</p>
+                  </div>
+                  <div class="icon">
+                    <i class="flaticon-046-blood-pressure"></i>
+                    <p>Pressão</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+      
+    </div>
+  </div>
+</section>
+
+
+<style>
+  /* ===============================
+     SLIDER REFINADO
+  =============================== */
+  .slider-2 {
+    position: relative;
+  }
+
+  .slider-2 .slide {
+    position: relative;
+    color: #fff;
+    text-align: left;
+  }
+
+  .slider-2 .bg-overlay-dark-slider::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      to right,
+      rgba(15, 23, 42, 0.85),
+      rgba(15, 23, 42, 0.3)
+    );
+    z-index: 1;
+  }
+
+  .slider-2 .bg-section img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+  }
+
+  .slider-2 .slide-content {
+    position: relative;
+    z-index: 2;
+    padding: 160px 0;
+  }
+
+  .slide-headline {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    color: #fff;
+  }
+
+  .slide-desc {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #e2e8f0;
+    max-width: 550px;
+  }
+
+  .slide-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+  }
+
+  .slide-list .icon {
+    text-align: center;
+  }
+
+  .slide-list .icon i {
+    font-size: 2.2rem;
+    color: #00bcd4;
+    transition: transform 0.3s ease;
+  }
+
+  .slide-list .icon p {
+    margin-top: 5px;
+    font-size: 0.9rem;
+    color: #f1f1f1;
+    text-transform: capitalize;
+  }
+
+  .slide-list .icon:hover i {
+    transform: scale(1.2);
+  }
+
+  .btn--primary {
+    /* background-color: #00bcd4; */
+    color: #fff;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    border: none;
+  }
+
+  .btn--primary:hover {
+    background-color: #009bb0;
+  }
+
+ /* === BACKGROUND VÍDEO PARA SLIDER === */
+.slide {
+  position: relative;
+  overflow: hidden;
+}
+
+.slide video.video-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* Certifica que o conteúdo do slide fica acima do vídeo */
+.slide .container,
+.slide .slide-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* O overlay escuro por cima do vídeo */
+.bg-overlay-video::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(6, 23, 51, 0.4) 0%,
+    rgba(29, 42, 77, 0.6) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+
+
+  @media (max-width: 992px) {
+    .slide-content {
+      padding: 100px 0;
+    }
+    .slide-headline {
+      font-size: 2.2rem;
+    }
+  }
+</style>
+
+      <!--
+      ============================
+      FeaturesBar Section
+      ============================
+      -->
+      <section class="features-bar" id="featuresBar-1">
+        <div class="bg-section">
+          <img src="assets/images/background/pattern-2.jpg" alt="background" />
+        </div>
+        <div class="container">
+          <div class="row g-0 features-holder">
+            <div class="col-12 col-lg-3">
+              <!-- Start .widget-reservation-->
+              <div class="feature-panel feature-reservation">
+                <div class="feature-content">
+                  <i class="flaticon-022-medical"></i>
+                  <h5>Casos de Emergência</h5>
+                  <p>
+                    Fique à vontade para entrar em contato para qualquer dúvida geral ou médica. <br>Ligue para nós
+                  </p>
+                  <a href="tel:+244947225316"
+                    ><span class="fas fa-phone-alt"></span> 947 225 316</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-3">
+              <!-- Start .widget-timetable-->
+              <div class="feature-panel feature-timetable">
+                <div class="feature-content">
+                  <i class="flaticon-028-book"></i>
+                  <h5>horários dos médicos</h5>
+                  <p>
+                    Médicos qualificados disponíveis seis dias por semana, consulte nosso
+                    horário para agendar uma consulta.
+                  </p>
+                  <a
+                    class="btn btn--transparent btn-line btn-line-before"
+                    href="#"
+                  >
+                    <span class="line"> <span> </span></span
+                    ><span>Ver Horários</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-3">
+              <!-- Start .widget-opening-hours-->
+              <div class="feature-panel feature-opening-hours">
+                <div class="feature-content">
+                  <i class="flaticon-014-uniform"></i>
+                  <h5>horários de funcionamento</h5>
+                  <ul class="list-unstyled">
+                    <li>
+                      <span>segunda-sexta</span><span>8:00 - 19:00</span>
+                    </li>
+                    <li><span>sábado</span><span>07:00 - 22:00</span></li>
+                    <li><span>domingo</span><span>07:00 - 14:00</span></li>
+                    <li><span>Farmacia</span><span>24HR / 7DAYS</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-3">
+              <!-- Start .widget-location-->
+              <div class="feature-panel feature-location">
+                <div class="feature-content">
+                  <i class="flaticon-042-clinic"></i>
+                  <h5>Localização</h5>
+                  <p>
+                    Bairro 1º Maio, Rua 11 de Novembro, S/N
+                  </p>
+                  <div class="map-img" style="text-align: center;">
+                    <a href="contact.html"></a
+                    ><img src="assets/images/background/map.png" width="180" height="75" alt="map" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- End .heading-->
+           	
+
+        </div>
+        <!-- End .container-->
+       <!-- Convenios -->
+<section class="py-5" style="background-color: #fafafa">
+  <div class="container text-center">
+    <div class="container">
+      <h2 style="margin-top: 40px; text-align: left">
+        <b>Os Nossos Convênios</b>
+      </h2>
+    </div>
+    <!-- //CONTAINER -->
+    <div class="carousel-wrapper-multiline d-flex flex-column gap-4">
+      <!-- Linha 1 -->
+      <div class="carousel-line">
+        <div class="carousel-track">
+          <img
+            src="./assets/images/seguradoras/te/Global.svg"
+            alt="Global"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/unisaud.svg"
+            alt="Unisaúde"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/3.svg"
+            alt="Sanlam"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Saude+.svg"
+            alt="Saúde+"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/5.svg"
+            alt="BIC"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Nossa.svg"
+            alt="Nossa"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/International.svg"
+            alt="International"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Fidelidade.svg"
+            alt="Fidelidade"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Sol.svg"
+            alt="Sol"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Prudencial.svg"
+            alt="Prudencial"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/OracleMed.svg"
+            alt="OracleMed"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/mci.svg"
+            alt="MCI Care"
+            class="logo"
+            draggable="false"
+          />
+        </div>
+        <div class="carousel-track">
+          <!-- Cópia para loop -->
+          <img
+            src="./assets/images/seguradoras/te/Global.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/unisaud.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/3.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Saude+.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/5.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Nossa.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/International.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Fidelidade.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Sol.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Prudencial.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/OracleMed.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/mci.svg"
+            class="logo"
+            draggable="false"
+          />
+        </div>
+      </div>
+      <!-- Linha 2 -->
+      <div class="carousel-line">
+        <div class="carousel-track">
+          <img
+            src="./assets/images/seguradoras/te/OracleMed.svg"
+            alt="OracleMed"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/mci.svg"
+            alt="MCI Care"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Sol.svg"
+            alt="Sol"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Fidelidade.svg"
+            alt="Fidelidade"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Nossa.svg"
+            alt="Nossa"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/3.svg"
+            alt="Sanlam"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/unisaud.svg"
+            alt="Unisaúde"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/5.svg"
+            alt="BIC"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Global.svg"
+            alt="Global"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Saude+.svg"
+            alt="Saúde+"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/International.svg"
+            alt="International"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Prudencial.svg"
+            alt="Prudencial"
+            class="logo"
+            draggable="false"
+          />
+        </div>
+        <div class="carousel-track">
+          <!-- Cópia para loop -->
+          <img
+            src="./assets/images/seguradoras/te/OracleMed.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/mci.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Sol.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Fidelidade.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Nossa.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/3.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/unisaud.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/5.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Global.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Saude+.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/International.svg"
+            class="logo"
+            draggable="false"
+          />
+          <img
+            src="./assets/images/seguradoras/te/Prudencial.svg"
+            class="logo"
+            draggable="false"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="carousel-controls">
+    <button class="carousel-btn prev">&#10094;</button>
+    <button class="carousel-btn next">&#10095;</button>
+  </div>
+</section>
+<br /><br />
+<style>
+  .carousel-wrapper-multiline {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-line {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+.carousel-line::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 40px;
+  padding: 20px 0;
+}
+
+.logo {
+  flex-shrink: 0;
+  width: 140px;
+  filter: grayscale(100%);
+  opacity: 0.5;
+  transition: all 0.4s ease;
+}
+.logo:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Controlo com setas */
+.carousel-controls {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.carousel-btn {
+  pointer-events: all;
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  padding: 8px 12px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.carousel-btn:hover {
+  background: white;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .logo {
+    width: 90px;
+  }
+}
+
+</style>
+
+
+
+    <script>
+            let intervalId;
+
+            function getRandomUniqueIndexes(arrayLength, count) {
+              const indexes = new Set();
+              while (indexes.size < count) {
+                const rand = Math.floor(Math.random() * arrayLength);
+                indexes.add(rand);
+              }
+              return Array.from(indexes);
+            }
+
+            function activateRandomLogos() {
+              const logos = document.querySelectorAll('.logo');
+              logos.forEach(logo => logo.classList.remove('active'));
+              const indexes = getRandomUniqueIndexes(logos.length, 6);
+              indexes.forEach(i => logos[i].classList.add('active'));
+            }
+
+            function startRotation() {
+              intervalId = setInterval(activateRandomLogos, 3500);
+            }
+
+            function stopRotation() {
+              clearInterval(intervalId);
+            }
+
+            document.addEventListener('DOMContentLoaded', () => {
+              const logos = document.querySelectorAll('.logo');
+              const lines = document.querySelectorAll('.carousel-line');
+
+              startRotation();
+
+              // Hover pausa rotação dos logos
+              logos.forEach(logo => {
+                logo.addEventListener('mouseenter', () => stopRotation());
+                logo.addEventListener('mouseleave', () => startRotation());
+              });
+
+              // Drag manual (mouse + touch)
+              function enableManualScroll(line) {
+                let isDown = false, startX, scrollLeft;
+
+                line.addEventListener('mousedown', e => {
+                  isDown = true;
+                  startX = e.pageX - line.offsetLeft;
+                  scrollLeft = line.scrollLeft;
+                });
+
+                line.addEventListener('mouseup', () => isDown = false);
+                line.addEventListener('mouseleave', () => isDown = false);
+                line.addEventListener('mousemove', e => {
+                  if (!isDown) return;
+                  const x = e.pageX - line.offsetLeft;
+                  line.scrollLeft = scrollLeft - (x - startX) * 1.5;
+                });
+
+                let startTouchX = 0;
+                line.addEventListener('touchstart', e => startTouchX = e.touches[0].clientX);
+                line.addEventListener('touchmove', e => {
+                  const delta = startTouchX - e.touches[0].clientX;
+                  line.scrollLeft += delta;
+                  startTouchX = e.touches[0].clientX;
+                });
+              }
+
+              lines.forEach(line => enableManualScroll(line));
+
+              // Rolagem automática contínua da linha, **não quebra arraste manual**
+              lines.forEach(line => {
+                let pos = line.scrollLeft;
+                const speed = 0.5; // ajuste a velocidade
+                function autoScroll() {
+                  if (!line.matches(':hover')) { // pausa ao hover/arraste
+                    pos += speed;
+                    if (pos >= line.scrollWidth / 2) pos = 0;
+                    line.scrollLeft = pos;
+                  } else {
+                    pos = line.scrollLeft; // mantém posição
+                  }
+                  requestAnimationFrame(autoScroll);
+                }
+                autoScroll();
+              });
+
+              // Setas de navegação
+              const prevBtn = document.querySelector('.carousel-btn.prev');
+              const nextBtn = document.querySelector('.carousel-btn.next');
+
+              if (prevBtn && nextBtn) {
+                prevBtn.addEventListener('click', () => lines.forEach(line => line.scrollBy({ left: -200, behavior: 'smooth' })));
+                nextBtn.addEventListener('click', () => lines.forEach(line => line.scrollBy({ left: 200, behavior: 'smooth' })));
+              }
+            });
+            </script>
+    </section>
+    <!--
+    ============================
+    Testimonials #02 Section
+    ============================
+    -->
+<!-- especialidades -->
+			<section  style="background-color: #fff !important;;">
+				<!-- CONTAINER -->
+				<div class="container">
+					<h2><b>Especialidades</b></h2>
+				</div><!-- //CONTAINER -->
+
+				<div class="projects-wrapper" data-appear-top-offset="-200" data-animated="fadeInUp">
+					<!-- PROJECTS SLIDER -->
+					<div class="owl-demo owl-carousel projects_slider">
+
+
+
+						<!-- work5 -->
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/16.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/rx.html">RX</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work5 -->
+
+						<!-- work5 -->
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/5.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/urologia.html">RX</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work5 -->
+
+						<!-- work2 -->
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/1.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/pediatria.html">Pediatria</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work2 -->
+
+						<!-- work3 -->
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/2.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/cardiologia.html">Cardiologia</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work3 -->
+
+						<!-- work4 -->
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/3.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/ortopedia.html">Ortopedia</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work4 -->
+
+
+
+						<!-- work6 -->
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/6.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/gastroenterologia.html">Gastroenterologia</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work6 -->
+
+						<!-- work7 -->
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/7.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/otorrinolaringologia.html">Otorrinolaringologia</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work7 -->
+
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/8.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/endocrinologista.html">Endocrinologista</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work7 -->
+
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/9.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/neurologia.html">Neurologia</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work7 -->
+
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/10.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/dermatologia.html">Dermatologia</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work7 -->
+
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/11.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/pneumologia.html">Pneumologia</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work7 -->
+
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/12.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/oftalmología_optometria.html">Oftalmología /
+											Optometria</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work7 -->
+
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/13.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/psicologia.html">Psicologia</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work7 -->
+
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/14.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/fisioterapia.html">Fisioterapia</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work7 -->
+
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/15.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/ecografias.html">Ecografias</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work7 -->
+
+						<!-- work1 -->
+						<div class="item">
+							<div class="work_item">
+								<div class="work_img">
+									<img src="./assets/images/cl/4.png" alt="" />
+
+								</div>
+								<div class="work_description">
+									<div class="work_descr_cont">
+										<a href="#/ginecologia_obstetricia.html">Ginecologia /
+											Obstetricia</a>
+
+									</div>
+								</div>
+							</div>
+						</div><!-- //work1 -->
+
+					</div><!-- //PROJECTS SLIDER -->
+				</div>
+			</section>
+
+      
+      <!--
+      ============================
+      Team Carousel #1 Section
+      ============================
+      -->
+      <section class="team team-modern team-carousel" id="teamCarousel-1">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-lg-5">
+              <div class="heading heading-5">
+                <h2 class="heading-title">Conheça os nossos médicos</h2>
+                <p class="heading-desc">
+                  Our administration and support staff have exceptional skills
+                  and trained to assist you with all enquiries.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12">
+              <div
+                class="carousel owl-carousel carousel-navs"
+                data-slide="3"
+                data-slide-rs="2"
+                data-autoplay="true"
+                data-nav="true"
+                data-dots="false"
+                data-space="30"
+                data-loop="true"
+                data-speed="3000"
+              >
+                <div>
+                  <div class="team-member" data-hover="">
+                    <div class="team-member-holder">
+                      <div class="team-img">
+                        <a class="link" href="doctors-single-modern.html"></a
+                        ><img
+                          src="assets/images/medicos/med2.png"
+                          alt="team member"
+                        />
+                      </div>
+                      <!-- End .team-img-->
+                      <div class="team-content-holder">
+                        <div class="team-content">
+                          <div class="team-title">
+                            <h4>
+                              <a href="doctors-single-modern.html"
+                                >Henriquis Barreto</a
+                              >
+                            </h4>
+                          </div>
+                          <div class="team-cat">
+                            <a href="#">Cardiology Specialist</a>
+                          </div>
+                          <div class="team-desc">
+                            <p>
+                              O Dr. Barreto é especializado no cuidado médico de bebés, crianças e adolescentes. Foca-se em promover o crescimento e desenvolvimento saudáveis,
+                            </p>
+                          </div>
+                          <div class="team-social">
+                            <a href="javascript:void(0)"
+                              ><i class="fab fa-facebook-f"> </i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fab fa-twitter"></i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fas fa-envelope"></i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fas fa-phone-alt"></i
+                            ></a>
+                          </div>
+                        </div>
+                        <!-- End .team-content-->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div class="team-member" data-hover="">
+                    <div class="team-member-holder">
+                      <div class="team-img">
+                        <a class="link" href="doctors-single-modern.html"></a
+                        ><img
+                          src="assets/images/medicos/med3.png"
+                          alt="team member"
+                        />
+                      </div>
+                      <!-- End .team-img-->
+                      <div class="team-content-holder">
+                        <div class="team-content">
+                          <div class="team-title">
+                            <h4>
+                              <a href="doctors-single-modern.html"
+                                >Nsoki Kimpembe</a
+                              >
+                            </h4>
+                          </div>
+                          <div class="team-cat">
+                            <a href="#">Ortopedia</a>
+                          </div>
+                          <div class="team-desc">
+                            <p>
+                              A Dra. Nsoki é especializado no diagnóstico, tratamento e prevenção de doenças e lesões que afetam ossos, articulações, músculos, ligamentos e tendões. 
+                            </p>
+                          </div>
+                          <div class="team-social">
+                            <a href="javascript:void(0)"
+                              ><i class="fab fa-facebook-f"> </i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fab fa-twitter"></i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fas fa-envelope"></i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fas fa-phone-alt"></i
+                            ></a>
+                          </div>
+                        </div>
+                        <!-- End .team-content-->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div>
+                  <div class="team-member" data-hover="">
+                    <div class="team-member-holder">
+                      <div class="team-img">
+                        <a class="link" href="doctors-single-modern.html"></a
+                        ><img
+                          src="assets/images/medicos/med1.png"
+                          alt="team member"
+                        />
+                      </div>
+                      <!-- End .team-img-->
+                      <div class="team-content-holder">
+                        <div class="team-content">
+                          <div class="team-title">
+                            <h4>
+                              <a href="doctors-single-modern.html"
+                                >Domingos Aberto</a
+                              >
+                            </h4>
+                          </div>
+                          <div class="team-cat"><a href="#">Cardiopneumologista</a></div>
+                          <div class="team-desc">
+                            <p>
+                              O Dr. Domingos é especializado no diagnóstico e tratamento de doenças que afetam o coração, os pulmões e o sistema respiratório. 
+                         
+                            </p>
+                          </div>
+                          <div class="team-social">
+                            <a href="javascript:void(0)"
+                              ><i class="fab fa-facebook-f"> </i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fab fa-twitter"></i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fas fa-envelope"></i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fas fa-phone-alt"></i
+                            ></a>
+                          </div>
+                        </div>
+                        <!-- End .team-content-->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--
+                <div>
+                  <div class="team-member" data-hover="">
+                    <div class="team-member-holder">
+                      <div class="team-img">
+                        <a class="link" href="doctors-single-modern.html"></a
+                        ><img
+                          src="assets/images/team/grid/6.jpg"
+                          alt="team member"
+                        />
+                      </div>-->
+                      <!-- End .team-img-->
+                     <!-- <div class="team-content-holder">
+                        <div class="team-content">
+                          <div class="team-title">
+                            <h4>
+                              <a href="doctors-single-modern.html"
+                                >Kiano Barker</a
+                              >
+                            </h4>
+                          </div>
+                          <div class="team-cat">
+                            <a href="#">Pathologist</a>
+                          </div>
+                          <div class="team-desc">
+                            <p>
+                              Barker help care for patients every day by
+                              providing their doctors with the information
+                              needed to ensure appropriate care.
+                            </p>
+                          </div>
+                          <div class="team-social">
+                            <a href="javascript:void(0)"
+                              ><i class="fab fa-facebook-f"> </i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fab fa-twitter"></i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fas fa-envelope"></i></a
+                            ><a href="javascript:void(0)"
+                              ><i class="fas fa-phone-alt"></i
+                            ></a>
+                          </div>
+                        </div>-->
+                        <!-- End .team-content-->
+                     <!--  </div>
+                    </div>
+                  </div>
+                </div>-->
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="action-bar">
+                <p class="note">
+                  <span><i class="fas fa-calendar-day"></i> Todos os dias, </span>
+                   os médicos estarão disponíveis das 8h às 12h. Por favor, ligue para confirmar sua consulta.
+                </p>
+                <a
+                  class="btn btn--primary btn-line btn-line-after"
+                  href="page-appointments.html"
+                  ><span>marcar consulta</span
+                  ><span class="line"><span></span></span
+                ></a>
+              </div>
+            </div>
+          </div>
+          <!-- .row-->
+        </div>
+        <!-- .container-->
+      </section>
+      <!--
+      ============================
+      Cta #3 Section
+      ============================
+      -->
+      <section class="cta cta-3" id="cta-3">
+        <div class="container">
+          <div class="heading heading-6">
+            <div class="row">
+              <div class="col-12 col-lg-5">
+                <p class="heading-subtitle">
+                  Cuidamos de si e da sua família.
+                </p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12 col-lg-5">
+                <h2 class="heading-title">
+                  Oferecemos cuidados médicos completos para todas as idades e necessidades.
+                </h2>
+              </div>
+              <!--End .col-lg-5-->
+              <div class="col-12 col-lg-6 offset-lg-1">
+                <div class="prief-set">
+                  <p>
+                    Orgulhamo-nos de oferecer os melhores serviços de saúde e cuidados médicos, com qualidade e dedicação reconhecidas.
+                    A nossa equipa de profissionais altamente qualificados, aliada a tecnologia avançada e anos de experiência, garante um atendimento humano, seguro e eficiente.
+                    Através de soluções integradas de cuidados de saúde, a Farmaclinic promove bem-estar e confiança para si e para a sua família.
+                  </p>
+                  <ul class="list-unstyled advantages-list">
+                    <li><i class="fas fa-check"></i> Médicos Especializados</li>
+                    <li><i class="fas fa-check"></i> Compromisso com o seu bem-estar</li>
+                    <li>
+                      <i class="fas fa-check"></i> Acompanhamento completo
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <!--End .col-lg-6-->
+            </div>
+          </div>
+        </div>
+        <div class="processes">
+          <div class="row g-0">
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="process-panel" data-hover="">
+                <p class="process-number">01.</p>
+                <div class="process-body">
+                  <div class="process-icon">
+                    <i class="flaticon-023-medical-history"></i>
+                  </div>
+                  <div class="process-content">
+                    <h5>Preencha a nossa ficha medica</h5>
+                    <p>
+                      A Farmaclinic oferece cobertura de saúde gratuita ou de baixo custo para adultos.
+                    </p>
+                    <a
+                      class="btn-line btn-line-before btn-line-inversed"
+                      href="doctors-timetable.html"
+                      ><span class="line"> <span> </span></span
+                      ><span>Formulario Medico</span></a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="process-panel" data-hover="">
+                <p class="process-number">02.</p>
+                <div class="process-body">
+                  <div class="process-icon">
+                    <i class="flaticon-043-cardiogram"></i>
+                  </div>
+                  <div class="process-content">
+                    <h5>Analise o seu histórico familiar</h5>
+                    <p>
+                      Exames de saúde ajudam a encontrar problemas com chances
+                      precoces, o que ajuda.
+                    </p>
+                    <a
+                      class="btn-line btn-line-before btn-line-inversed"
+                      href="javascript:void(0)"
+                      ><span class="line"> <span> </span></span
+                      ><span>Comece um check-up</span></a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="process-panel" data-hover="">
+                <p class="process-number">03.</p>
+                <div class="process-body">
+                  <div class="process-icon">
+                    <i class="flaticon-027-medical-report"></i>
+                  </div>
+                  <div class="process-content">
+                    <h5>Escolha os nossos programas</h5>
+                    <p>
+                      Temos protocolos para proteger os nossos pacientes e fornecer
+                      os cuidados necessários.
+                    </p>
+                    <a
+                      class="btn-line btn-line-before btn-line-inversed"
+                      href="javascript:void(0)"
+                      ><span class="line"> <span> </span></span
+                      ><span>explorar programas</span></a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="process-panel" data-hover="">
+                <p class="process-number">04.</p>
+                <div class="process-body">
+                  <div class="process-icon">
+                    <i class=".flaticon-021-medical-1"></i>
+                  </div>
+                  <div class="process-content">
+                    <h5>Apresente-se a médicos qualificados</h5>
+                    <p>
+                      Nossa equipe de administração e suporte possui habilidades
+                      excepcionais de atendimento ao público.
+                    </p>
+                    <a
+                      class="btn-line btn-line-before btn-line-inversed"
+                      href="page-appointments.html"
+                      ><span class="line"> <span> </span></span
+                      ><span>Conheça os nossos médicos</span></a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- End .processes-->
+      </section>
+      <!--
+      ============================
+      Donations #3 Section
+      ============================
+      -->
+      <section
+        class="donations donations-3 bg-overlay bg-parallax bg-overlay-theme"
+        id="donations-3"
+      >
+        <div class="bg-section">
+          <img src="assets/images/background/3.jpg" alt="background" />
+        </div>
+        <div class="container">
+          <div class="contact-panel contact-panel-3">
+            <div class="heading heading-light heading-11">
+              <h2 class="heading-title">
+                Marque agora a sua Consulta
+              </h2>
+              <p class="heading-desc">
+                Na nossa clínica, oferecemos uma ampla gama de especialidades médicas para atender às suas necessidades de saúde. 
+                Desde cuidados ginecológicos e obstétricos até consultas especializadas em cardiologia, ortopedia, e muito mais, estamos aqui para cuidar de você e da sua família.
+              </p>
+              <p class="heading-desc">
+                  Entre em contato conosco pelo telefone ou preencha o formulário de agendamento online em nosso site.
+                   Nossa equipe terá o prazer de ajudá-lo a encontrar o horário mais conveniente para a sua consul
+              </p>
+              <div class="donations-action">
+                <a class="btn btn--white" href="contact.html"
+                  >Ligar <i class="fa fa-telephone"></i></a
+                ><a
+                  class="btn btn--transparent btn--inversed"
+                  href="page-faqs.html"
+                  >ajuda &amp; perguntas frequentes</a
+                >
+              </div>
+              
+            </div>
+            <div class="contact-card">
+              <div class="contact-body">
+                <h5 class="card-heading">Agendar uma consulta</h5>
+
+                <p class="card-desc">
+                  ique à vontade para entrar em contato com nossa equipe para qualquer dúvida geral ou médica. Nossos médicos receberão ou retornarão todas as ligações urgentes
+                </p>
+                <form
+                  class="contactForm"
+                  method="post"
+                  action="assets/php/contact.php"
+                >
+                  <div class="row">
+                    <div class="col-12 col-md-6">
+                      <div class="select-holder">
+                        <select class="form-control" >
+                          <option value="Centro">Centro Medico</option>
+                        
+                        </select>
+                        <div class="badge">Departamento</div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <div class="select-holder">
+                        <select class="form-control" style="max-height: 10px !important; overflow-y: auto;">
+                          <option selected value="default">Consulta Geral</option>
+                          <option value="cardiologia">Cardiologia</option>
+                          <option value="oftalmologia">Oftalmologia</option>
+                          <option value="pneumologia">Pneumologia</option>
+                          <option value="pediatria">Pediatria</option>
+                          <option value="dermatologia">Dermatologia</option>
+                          <option value="ortopedia">Ortopedia</option>
+                          <option value="gastroenterologia">Gastroenterologia</option>
+                          <option value="endocrinologia">Endocrinologia</option>
+                          <option value="neurologia">Neurologia</option>
+                          <option value="urologia">Urologia</option>
+                          <option value="ginecologia-obstetricia">Ginecologia e Obstetrícia</option>
+                          <option value="otorrinolaringologia">Otorrinolaringologia</option>
+                          <option value="medicina-familia">Medicina de Família</option>
+                          <option value="medicina-interna">Medicina Interna</option>
+                          <option value="psicologia">Psicologia</option>
+                        </select>
+                      <div class="badge">Especialidades</div>
+
+
+                      </div>
+                    </div>
+
+      
+                    <div class="col-12 col-md-12 col-lg-6">
+                      <input
+                        class="form-control"
+                        type="text"
+                        name="contact-name"
+                        placeholder="Nome"
+                        required=""
+                      />
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-6">
+                      <input
+                        class="form-control"
+                        type="text"
+                        name="contact-email"
+                        placeholder="E-mail"
+                        required=""
+                      />
+                    </div>
+                   <div class="col-12 col-md-6 col-lg-4">
+                      <input
+                        class="form-control"
+                        type="text"
+                        name="contact-phone"
+                        id="contact-phone"
+                        placeholder="+244"
+                        required
+                        maxlength="11"
+                      />
+                  </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                      <div class="date-select">
+                        <input
+                          class="form-control"
+                          type="text"
+                          onfocus="(this.type='date')"
+                          onblur="(this.type='text')"
+                          placeholder="Selecionar Data"
+                          name="contact-date"
+                          value=""
+                          required=""
+                        /><i class="fas fa-calendar-day"></i>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                      <div class="time-select">
+                        <input
+                          class="form-control"
+                          type="text"
+                          onfocus="(this.type='time')"
+                          onblur="(this.type='text')"
+                          placeholder="Selecionar Hora"
+                          name="contact-date"
+                          value=""
+                          required=""
+                        /><i class="fas fa-clock"></i>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <button
+                        class="btn btn--secondary btn-line btn-line-before btn--block"
+                      >
+                        <span class="line"> <span> </span></span
+                        ><span>Agendar a sua consulta</span>
+                      </button>
+                    </div>
+                    <div class="col-12">
+                      <div class="contact-result"></div>
+                    </div>
+                  </div>
+                </form>
+              </div>
+              <!-- End .contact-body -->
+            </div>
+          </div>
+          <!-- End .contact-panel-->
+        </div>
+        <!-- End .container-->
+      </section>
+      <!--
+      ============================
+      Blog #2 Section
+      ============================
+      -->
+      
+      <!--
+      ============================
+      Footer #01
+      ============================
+      -->
+      <footer class="footer footer-1">
+        <div class="footer-top">
+          <div class="container">
+            <div class="row">
+              <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="footer-widget widget-contact">
+                  <div class="footer-widget-title">
+                    <h5>contato rápido</h5>
+                  </div>
+                  <div class="widget-content">
+                    <p>
+                      Se você tiver alguma dúvida ou precisar de ajuda, sinta-se à vontade para entrar em contato com nossa equipe.
+                    </p>
+                    <ul>
+                      <li class="phone">
+                        <a href="tel:+244947225316"
+                          ><b><i class="fas fa-phone-alt"></i>  947 225 316</b></a
+                        >
+                      </li>
+                      <li class="address">
+                        <a href="#"
+                          >Bairro 1º Maio, Rua 11 de Novembro, S/N</a
+                        >
+                      </li>
+                    </ul>
+                    <a class="directions" href="javascript:void(0)"
+                      ><i class="icon-arrow-right"></i>obter direções</a
+                    >
+                  </div>
+                </div>
+                <!--  End .col-lg-3-->
+              </div>
+              <div class="col-sm-6 col-md-3 col-lg-2 offset-lg-0">
+                <div class="footer-widget widget-links">
+                  <div class="footer-widget-title">
+                    <h5>Departamentos</h5>
+                  </div>
+                  <div class="widget-content">
+                    <ul>
+                      <li><a href="javascript:void(0)">Centro Medico</a></li>
+                      <li><a href="javascript:void(0)">Fisioterapia</a></li>
+                      <li>
+                        <a href="javascript:void(0)">Farmacia</a>
+                      </li>
+                      <li><a href="javascript:void(0)">Corporate</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!--  End .col-lg-2-->
+              <div class="col-sm-6 col-md-3 col-lg-2">
+                <div class="footer-widget widget-links">
+                  <div class="footer-widget-title">
+                    <h5>links</h5>
+                  </div>
+                  <div class="widget-content">
+                    <ul>
+                      <li><a href="javascript:void(0)">Sobre Nós</a></li>
+                      <li><a href="javascript:void(0)">Nossa Clínica</a></li>
+                      <li><a href="javascript:void(0)">Nossos Médicos</a></li>
+                      <li><a href="javascript:void(0)">Consultas</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!--  End .col-lg-2-->
+              <div class="col-sm-6 col-md-4 col-lg-2 offset-lg-0">
+                <div class="footer-widget widget-links">
+                  <div class="footer-widget-title">
+                    <h5>Ajuda</h5>
+                  </div>
+                  <div class="widget-content">
+                    <ul>
+                      <li><a href="javascript:void(0)">ajuda &amp; FAQs</a></li>
+                      <li><a href="javascript:void(0)">contatos</a></li>
+                      <li><a href="javascript:void(0)">carreiras</a></li>
+                      <li><a href="javascript:void(0)">mapa do site</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!--  End .col-lg-2-->
+              <div class="col-12 col-sm-6 col-lg-3">
+                <div class="footer-widget widget-newsletter">
+                  <div class="footer-widget-title">
+                    <h5>newsletter</h5>
+                  </div>
+                  <div class="widget-content">
+                    <form class="form-newsletter mailchimp">
+                      <div class="form-group">
+                        <input
+                          class="form-control"
+                          type="email"
+                          name="email"
+                          placeholder="Seu endereço de email"
+                          required="required"
+                        />
+                        <div class="submit">
+                          <input type="submit" value="" />
+                        </div>
+                      </div>
+                      <div class="custom-radio-group">
+                        <div
+                          class="custom-control custom-radio custom-control-inline"
+                        >
+                          <input
+                            class="custom-control-input"
+                            type="radio"
+                            id="customRadioInline2"
+                            name="customRadioInline2"
+                            required="required"
+                          />
+                          <label for="customRadioInline2"
+                            >Aceito a política de privacidade e os termos.</label
+                          >
+                        </div>
+                      </div>
+                      <div class="subscribe-alert"></div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="clearfix"></div>
+          </div>
+          <!--  End .container-->
+        </div>
+        <!--  End .footer-center-->
+        <div class="footer-bottom">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <div class="footer-copyright">
+                  <div class="copyright">
+                    <span>
+                      &copy; <span id="ano-atual"></span> 
+                      <a href="https://itsall4u.ao">ITSALL4U</a>.  
+                      Todos os direitos reservados.
+                    </span>
+
+                    <script>
+                      // Pega o ano atual e insere no span
+                      document.getElementById('ano-atual').textContent = new Date().getFullYear();
+                    </script>
+
+                    <ul class="list-unstyled social-icons">
+                      <!--<li>
+                        <a class="share-facebook" href="#"
+                          ><i class="fab fa-facebook-f"> </i
+                        ></a>
+                      </li>-->
+                      <li>
+                        <a class="share-instagram" href="#"
+                          ><i class="fab fa-instagram"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a class="share-twitter" href="#"
+                          ><i class="fab fa-linkedin-in"></i
+                        ></a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--  End .row-->
+        </div>
+        <!--  End .footer-bottom-->
+      </footer>
+      <div class="backtop" id="back-to-top" data-hover="">
+        <svg
+          class="bi bi-chevron-up"
+          xmlns="http://www.w3.org/2000/svg"
+          width="16"
+          height="16"
+          fill="currentColor"
+          viewBox="0 0 16 16"
+        >
+          <path
+            fill-rule="evenodd"
+            d="M7.646 4.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1-.708.708L8 5.707l-5.646 5.647a.5.5 0 0 1-.708-.708l6-6z"
+          ></path>
+        </svg>
+      </div>
+    </div>
+    <!--  Footer Scripts==
+    -->
+    <script src="./assets/js/vendor/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/vendor.min.js"></script>
+    <script src="./assets/js/functions.js"></script>
+    <script src="./assets/js/jquery.min.js"></script>
+		<script src="./assets/js/superfish.min.js"></script>
+		<script src="./assets/js/myscript.js"></script>
+	<!-- Scripts no final do body -->
+		<script src="./assets/js/owl.carousel.js"></script>
+		<script src="./assets/js/myscript.js"></script>
+
+		<!-- Swiper JS DEVE vir antes da inicialização -->
+		<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+		<!-- Inicialização do Swiper -->
+		<script>
+			const swiper = new Swiper('.partner-swiper', {
+				slidesPerView: 2, // valor base
+				spaceBetween: 30,
+				loop: true,
+				freeMode: true,
+				freeModeMomentum: false,
+				speed: 3000,
+				autoplay: {
+					delay: 0,
+					disableOnInteraction: false,
+				},
+				allowTouchMove: false,
+				touchRatio: 0,
+				breakpoints: {
+					576: {
+						slidesPerView: 3
+					},
+					768: {
+						slidesPerView: 4
+					},
+					992: {
+						slidesPerView: 5
+					},
+					1200: {
+						slidesPerView: 6
+					}
+				}
+			});
+		</script>
+    
+    <script>
+  $(document).ready(function () {
+    const $carousel = $('.slider-carousel');
+
+    // Função para pausar todos os vídeos e tocar só os visíveis
+    function updateVideos() {
+      // pausa todos
+      $carousel.find('video').each(function () {
+        try { this.pause(); } catch(e) {}
+      });
+
+      // toca os vídeos que estejam dentro de .owl-item.active
+      $carousel.find('.owl-item.active').each(function () {
+        const v = $(this).find('video').get(0);
+        if (v) {
+          try {
+            // reinicia e toca
+            v.currentTime = 0;
+            v.play();
+          } catch (e) {
+            // autoplay pode falhar se não estiver muted — garantimos muted no HTML
+            console.warn('Não foi possível iniciar vídeo:', e);
+          }
+        }
+      });
+    }
+
+    // Ao iniciar o owl, actualiza vídeos
+    $carousel.on('initialized.owl.carousel', function () {
+      updateVideos();
+    });
+
+    // Ao mudar de slide, actualiza vídeos
+    $carousel.on('changed.owl.carousel translated.owl.carousel', function () {
+      updateVideos();
+    });
+
+    // Trigger inicial (caso o evento não dispare)
+    setTimeout(updateVideos, 600);
+  });
+</script>
+<script>
+  const phoneInput = document.getElementById("contact-phone");
+
+  phoneInput.addEventListener("input", function (e) {
+    let value = e.target.value.replace(/\D/g, ""); // Remove tudo que não for número
+    if (value.length > 9) value = value.slice(0, 9); // Limita a 9 dígitos
+
+    // Aplica a máscara 9xx xxx xxx
+    if (value.length > 6) {
+      value = value.replace(/(\d{3})(\d{3})(\d{0,3})/, "$1 $2 $3");
+    } else if (value.length > 3) {
+      value = value.replace(/(\d{3})(\d{0,3})/, "$1 $2");
+    }
+
+    e.target.value = value.trim();
+  });
+</script>
+
+
+  </body>
+</html>

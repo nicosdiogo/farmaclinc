@@ -1,0 +1,1 @@
+[20-Feb-2025 06:11:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/itsallua/farmaclinic/images/cl/engine.php:1) in phar:///home/itsallua/farmaclinic/images/cl/engine.php/zhfgz2atmzqty5qmz3qjyxmtzhdto5cty.kjn4y on line 36
